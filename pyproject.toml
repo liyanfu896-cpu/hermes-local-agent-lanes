@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hermes-local-agent-lanes"
+version = "0.1.0"
+description = "Safe local-model MCP support lanes for a cloud owner agent"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Joseph / Hermes Agent"}]
+keywords = ["hermes-agent", "mcp", "mlx", "local-llm", "agents"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+]
+
+dependencies = []
+
+[project.scripts]
+local-agent-lane-mcp = "hermes_local_agent_lanes.mcp_support_server:main"
+local-agent-lane-router = "hermes_local_agent_lanes.owner_router:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

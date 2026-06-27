@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "local-support-lane": {
+      "command": "ssh",
+      "args": [
+        "user@your-mac-or-workstation",
+        "cd /path/to/hermes-local-agent-lanes && LOCAL_MODEL_BASE_URL=http://127.0.0.1:18085/v1/chat/completions LOCAL_MODEL_NAME=your-local-model python3 -m hermes_local_agent_lanes.mcp_support_server"
+      ]
+    }
+  }
+}
